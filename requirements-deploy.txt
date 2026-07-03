@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+langchain-text-splitters
+rank-bm25
+pydantic-settings
+python-dotenv
+groq
+fastapi
+uvicorn
